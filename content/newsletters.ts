@@ -132,7 +132,12 @@ export const newsletters: Newsletter[] = [
       es: "7 - 11 de diciembre",
     },
 
-    updatesLead: blank,
+    // One note this week, so it reads as a short message rather than a list
+    // of one bullet.
+    updatesLead: {
+      en: "**Wednesday is an early release day.** If your child will be going home a different way than usual, please let me know. Otherwise, your child will be dismissed using their normal transportation arrangement.",
+      es: "**El miércoles es día de salida temprana.** Si su hijo/a se irá a casa de una manera distinta a la habitual, por favor avíseme. De lo contrario, saldrá según su transporte de siempre.",
+    },
 
     updates: [],
 
@@ -145,15 +150,34 @@ export const newsletters: Newsletter[] = [
       },
       {
         when: { en: "Tuesday, December 8th", es: "Martes 8 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Quarter 2 Progress Reports are available",
+            es: "Los informes de progreso del segundo trimestre ya están disponibles",
+          },
+        ],
       },
       {
         when: { en: "Wednesday, December 9th", es: "Miércoles 9 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "**Early Release Day**",
+            es: "**Día de salida temprana**",
+          },
+          {
+            en: "Module 2 Unit 2 Mid-Unit Assessment",
+            es: "Evaluación de Mitad de Unidad del Módulo 2, Unidad 2",
+          },
+        ],
       },
       {
         when: { en: "Thursday, December 10th", es: "Jueves 10 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "PTA Meeting 5:30-6:30pm",
+            es: "Reunión de la PTA de 5:30 a 6:30pm",
+          },
+        ],
       },
       {
         when: { en: "Friday, December 11th", es: "Viernes 11 de diciembre" },
@@ -165,7 +189,13 @@ export const newsletters: Newsletter[] = [
 
     reminders: [],
 
-    birthdays: [],
+    birthdays: [
+      {
+        id: "ian",
+        name: "Ian",
+        date: { en: "December 9th", es: "9 de diciembre" },
+      },
+    ],
 
     learning: [
       {
@@ -176,7 +206,16 @@ export const newsletters: Newsletter[] = [
           en: "Social Emotional Learning",
           es: "Aprendizaje Socioemocional",
         },
-        body: [],
+        body: [
+          {
+            en: "Students will explore how generosity can be shown through kind words, including others, helping others, caring for shared spaces, and giving their time to support the community.",
+            es: "Los estudiantes explorarán cómo se puede demostrar generosidad con palabras amables, incluyendo a los demás, ayudando a otros, cuidando los espacios que compartimos y dando su tiempo para apoyar a la comunidad.",
+          },
+          {
+            en: "**Continue the Conversation at Home:** Ask your child, \u201cHow did you show generosity today?\u201d or \u201cHow did someone show generosity to you?\u201d",
+            es: "**Continúe la conversación en casa:** Pregúntele a su hijo/a: «¿Cómo mostraste generosidad hoy?» o «¿Cómo alguien fue generoso contigo?»",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
@@ -188,10 +227,18 @@ export const newsletters: Newsletter[] = [
         color: "lilac",
         emoji: "📚",
         name: { en: "ELA", es: "Lengua y Literatura" },
-        body: [],
+        body: [
+          {
+            en: "Students are conducting research on animals by closely reading texts and websites, answering research questions with evidence, organizing information into categories, and beginning an informative writing piece about their expert animal. They will also practice identifying and using modal auxiliaries (words like *can*, *should*, and *might*).",
+            es: "Los estudiantes están investigando sobre los animales: leen textos y sitios web con atención, responden preguntas de investigación con evidencia, organizan la información en categorías y comienzan un texto informativo sobre el animal del que son expertos. También practicarán identificar y usar los verbos modales (palabras como *can*, *should* y *might*).",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Weekly Reading Log due Friday, 12/11.",
+          es: "El registro de lectura semanal se entrega el viernes 11 de diciembre.",
+        },
         // The reading log is the same every week, so the link stays put.
         directionsLink: "/weekly-reading-log-directions.pdf",
         directionsLabel: {
@@ -204,22 +251,35 @@ export const newsletters: Newsletter[] = [
         color: "clay",
         emoji: "➗️",
         name: { en: "Math", es: "Matemáticas" },
-        body: [],
+        body: [
+          {
+            en: "Students are working with place value concepts by comparing and ordering multi-digit numbers, exploring numbers that are ten times as much as others, and practicing rounding multi-digit numbers.",
+            es: "Los estudiantes trabajan con el valor posicional: comparan y ordenan números de varios dígitos, exploran números que son diez veces mayores que otros y practican redondear números de varios dígitos.",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Worksheet due Friday, 12/11.",
+          es: "La hoja de trabajo se entrega el viernes 11 de diciembre.",
+        },
         directionsLink: "",
         directionsLabel: directions,
       },
       {
         id: "social-studies",
         color: "ice",
-        emoji: "🔬",
+        emoji: "🌎",
         name: {
-          en: "Science & Social Studies",
-          es: "Ciencias y Estudios Sociales",
+          en: "Social Studies",
+          es: "Estudios Sociales",
         },
-        body: [],
+        body: [
+          {
+            en: "Students are learning about important groups that have influenced North Carolina and the United States, including Indigenous peoples during the Reservation Movement, Black Americans during the Civil War and Civil Rights Movement, and women during the World Wars.",
+            es: "Los estudiantes aprenden sobre grupos importantes que han influido en Carolina del Norte y en los Estados Unidos, entre ellos los pueblos indígenas durante el Movimiento de Reservaciones, los afroamericanos durante la Guerra Civil y el Movimiento por los Derechos Civiles, y las mujeres durante las Guerras Mundiales.",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
