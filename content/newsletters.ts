@@ -139,18 +139,56 @@ export const newsletters: Newsletter[] = [
       es: "**El miércoles es día de salida temprana.** Si su hijo/a se irá a casa de una manera distinta a la habitual, por favor avíseme. De lo contrario, saldrá según su transporte de siempre.",
     },
 
-    updates: [],
+    updates: [
+      {
+        text: {
+          en: "**It's Around the World Spirit Week!** Explore the world with us — there is something to dress up for every day:",
+          es: "¡Es la Semana del Espíritu «Alrededor del Mundo»! Explore el mundo con nosotros — cada día hay algo para vestirse:",
+        },
+        points: [
+          {
+            en: "**Monday, 12/7 — Flag Colors Day:** Dress in the colors of your flag. Bring your flag, wear your flag.",
+            es: "**Lunes 7/12 — Día de los Colores de la Bandera:** Vestir los colores de su bandera. Traer su bandera o llevarla puesta.",
+          },
+          {
+            en: "**Tuesday, 12/8 — Sports Day:** Wear your favorite sports gear!",
+            es: "**Martes 8/12 — Día del Deporte:** ¡Llevar puesto su equipo deportivo favorito!",
+          },
+          {
+            en: "**Wednesday, 12/9 — Traditional Dress Day:** Wear clothing from your culture and heritage.",
+            es: "**Miércoles 9/12 — Día del Vestido Tradicional:** Llevar ropa de su cultura y herencia.",
+          },
+          {
+            en: "**Thursday, 12/10 — Global Tourist Day:** Dress like a tourist.",
+            es: "**Jueves 10/12 — Día del Turista Global:** Vestirse como turista.",
+          },
+          {
+            en: "**Friday, 12/11 — Unity Day:** Wear your school colors for school pride.",
+            es: "**Viernes 11/12 — Día de la Unidad:** Llevar los colores de la escuela con orgullo.",
+          },
+        ],
+      },
+    ],
 
     updatesClose: blank,
 
     upcomingDates: [
       {
         when: { en: "Monday, December 7th", es: "Lunes 7 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Flag Colors Day**",
+            es: "Semana del Espíritu: **Día de los Colores de la Bandera**",
+          },
+        ],
       },
       {
         when: { en: "Tuesday, December 8th", es: "Martes 8 de diciembre" },
         events: [
+          {
+            en: "Spirit Week: **Sports Day**",
+            es: "Semana del Espíritu: **Día del Deporte**",
+          },
           {
             en: "Quarter 2 Progress Reports are available",
             es: "Los informes de progreso del segundo trimestre ya están disponibles",
@@ -165,6 +203,10 @@ export const newsletters: Newsletter[] = [
             es: "**Día de salida temprana**",
           },
           {
+            en: "Spirit Week: **Traditional Dress Day**",
+            es: "Semana del Espíritu: **Día del Vestido Tradicional**",
+          },
+          {
             en: "Module 2 Unit 2 Mid-Unit Assessment",
             es: "Evaluación de Mitad de Unidad del Módulo 2, Unidad 2",
           },
@@ -174,6 +216,10 @@ export const newsletters: Newsletter[] = [
         when: { en: "Thursday, December 10th", es: "Jueves 10 de diciembre" },
         events: [
           {
+            en: "Spirit Week: **Global Tourist Day**",
+            es: "Semana del Espíritu: **Día del Turista Global**",
+          },
+          {
             en: "PTA Meeting 5:30-6:30pm",
             es: "Reunión de la PTA de 5:30 a 6:30pm",
           },
@@ -181,7 +227,12 @@ export const newsletters: Newsletter[] = [
       },
       {
         when: { en: "Friday, December 11th", es: "Viernes 11 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Unity Day**",
+            es: "Semana del Espíritu: **Día de la Unidad**",
+          },
+        ],
       },
     ],
 
