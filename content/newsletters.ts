@@ -124,6 +124,114 @@ const directions: Text = { en: "Directions", es: "Instrucciones" };
 /** A fresh, empty week. Copy this block to start each newsletter. */
 export const newsletters: Newsletter[] = [
   {
+    slug: "week-13",
+    week: 13,
+    date: "2026-12-18",
+    dateRange: {
+      en: "December 14 - December 18",
+      es: "14 - 18 de diciembre",
+    },
+
+    updatesLead: blank,
+
+    updates: [],
+
+    updatesClose: blank,
+
+    upcomingDates: [
+      {
+        when: { en: "Monday, December 14th", es: "Lunes 14 de diciembre" },
+        events: [],
+      },
+      {
+        when: { en: "Tuesday, December 15th", es: "Martes 15 de diciembre" },
+        events: [],
+      },
+      {
+        when: {
+          en: "Wednesday, December 16th",
+          es: "Miércoles 16 de diciembre",
+        },
+        events: [],
+      },
+      {
+        when: { en: "Thursday, December 17th", es: "Jueves 17 de diciembre" },
+        events: [],
+      },
+      {
+        when: { en: "Friday, December 18th", es: "Viernes 18 de diciembre" },
+        events: [],
+      },
+    ],
+
+    futureDates: [],
+
+    reminders: [],
+
+    birthdays: [],
+
+    learning: [
+      {
+        id: "sel",
+        color: "mint",
+        emoji: "💛",
+        name: {
+          en: "Social Emotional Learning",
+          es: "Aprendizaje Socioemocional",
+        },
+        body: [],
+        span: "full",
+        showHomework: false,
+        homework: blank,
+        directionsLink: "",
+        directionsLabel: directions,
+      },
+      {
+        id: "reading",
+        color: "lilac",
+        emoji: "📚",
+        name: { en: "ELA", es: "Lengua y Literatura" },
+        body: [],
+        span: "half",
+        showHomework: true,
+        homework: blank,
+        // The reading log is the same every week, so the link stays put.
+        directionsLink: "/weekly-reading-log-directions.pdf",
+        directionsLabel: {
+          en: "Weekly Reading Log Directions",
+          es: "Instrucciones del Registro de Lectura Semanal",
+        },
+      },
+      {
+        id: "math",
+        color: "clay",
+        emoji: "➗️",
+        name: { en: "Math", es: "Matemáticas" },
+        body: [],
+        span: "half",
+        showHomework: true,
+        homework: blank,
+        directionsLink: "",
+        directionsLabel: directions,
+      },
+      {
+        id: "social-studies",
+        color: "ice",
+        emoji: "🌎",
+        name: {
+          en: "Social Studies",
+          es: "Estudios Sociales",
+        },
+        body: [],
+        span: "full",
+        showHomework: false,
+        homework: blank,
+        directionsLink: "",
+        directionsLabel: directions,
+      },
+    ],
+  },
+  {
     slug: "week-12",
     week: 12,
     date: "2026-12-11",
