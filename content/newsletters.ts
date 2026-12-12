@@ -182,8 +182,8 @@ export const newsletters: Newsletter[] = [
             es: "Semana del Espíritu: **Día de los Calcetines Navideños**",
           },
           {
-            en: "Unit 3 Retest",
-            es: "Repetición del examen de la Unidad 3",
+            en: "Math Unit 3 Retest",
+            es: "Repetición del examen de la Unidad 3 de Matemáticas",
           },
         ],
       },
