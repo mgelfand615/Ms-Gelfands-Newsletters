@@ -134,33 +134,101 @@ export const newsletters: Newsletter[] = [
 
     updatesLead: blank,
 
-    updates: [],
+    updates: [
+      {
+        text: {
+          en: "**Progress reports are available in Infinite Campus.** Half of this quarter's grades have now been posted. If you have any questions or concerns about your child's scores, please reach out to me (Ms. Gelfand) for reading and Mrs. Phoso for math.",
+          es: "**Los informes de progreso ya están disponibles en Infinite Campus.** Ya se ha publicado la mitad de las calificaciones de este trimestre. Si tiene alguna pregunta o inquietud sobre las calificaciones de su hijo/a, comuníquese conmigo (Ms. Gelfand) para lectura y con Mrs. Phoso para matemáticas.",
+        },
+      },
+      {
+        text: {
+          en: "**It's Holiday Spirit Week!** There is something to dress up for every day:",
+          es: "**¡Es la Semana del Espíritu Navideño!** Cada día hay algo para vestirse:",
+        },
+        points: [
+          {
+            en: "**Monday, 12/14 — Holiday Sock Day:** Wear your favorite holiday socks!",
+            es: "**Lunes 14/12 — Día de los Calcetines Navideños:** ¡Llevar sus calcetines navideños favoritos!",
+          },
+          {
+            en: "**Tuesday, 12/15 — Holiday Hat Day:** Wear your favorite holiday hat!",
+            es: "**Martes 15/12 — Día del Gorro Navideño:** ¡Llevar su gorro navideño favorito!",
+          },
+          {
+            en: "**Wednesday, 12/16 — Deck the Halls:** Wear red and green!",
+            es: "**Miércoles 16/12 — Deck the Halls:** ¡Vestir de rojo y verde!",
+          },
+          {
+            en: "**Thursday, 12/17 — Ugly Sweater Day:** Wear your ugliest holiday sweater!",
+            es: "**Jueves 17/12 — Día del Suéter Feo:** ¡Llevar su suéter navideño más feo!",
+          },
+          {
+            en: "**Friday, 12/18 — Polar Express Day:** Wear your favorite holiday pajamas!",
+            es: "**Viernes 18/12 — Día del Polar Express:** ¡Llevar su pijama navideña favorita!",
+          },
+        ],
+      },
+    ],
 
     updatesClose: blank,
 
     upcomingDates: [
       {
         when: { en: "Monday, December 14th", es: "Lunes 14 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Holiday Sock Day**",
+            es: "Semana del Espíritu: **Día de los Calcetines Navideños**",
+          },
+          {
+            en: "Unit 3 Retest",
+            es: "Repetición del examen de la Unidad 3",
+          },
+        ],
       },
       {
         when: { en: "Tuesday, December 15th", es: "Martes 15 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Holiday Hat Day**",
+            es: "Semana del Espíritu: **Día del Gorro Navideño**",
+          },
+        ],
       },
       {
         when: {
           en: "Wednesday, December 16th",
           es: "Miércoles 16 de diciembre",
         },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Deck the Halls** (wear red and green)",
+            es: "Semana del Espíritu: **Deck the Halls** (vestir de rojo y verde)",
+          },
+        ],
       },
       {
         when: { en: "Thursday, December 17th", es: "Jueves 17 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Ugly Sweater Day**",
+            es: "Semana del Espíritu: **Día del Suéter Feo**",
+          },
+          {
+            en: "Module 2 Unit 2 End of Unit Assessment",
+            es: "Evaluación de Fin de Unidad del Módulo 2, Unidad 2",
+          },
+        ],
       },
       {
         when: { en: "Friday, December 18th", es: "Viernes 18 de diciembre" },
-        events: [],
+        events: [
+          {
+            en: "Spirit Week: **Polar Express Day**",
+            es: "Semana del Espíritu: **Día del Polar Express**",
+          },
+        ],
       },
     ],
 
@@ -168,7 +236,13 @@ export const newsletters: Newsletter[] = [
 
     reminders: [],
 
-    birthdays: [],
+    birthdays: [
+      {
+        id: "jessica",
+        name: "Jessica",
+        date: { en: "December 13th", es: "13 de diciembre" },
+      },
+    ],
 
     learning: [
       {
@@ -179,7 +253,16 @@ export const newsletters: Newsletter[] = [
           en: "Social Emotional Learning",
           es: "Aprendizaje Socioemocional",
         },
-        body: [],
+        body: [
+          {
+            en: "This week, students are exploring generosity by learning how to consider others' needs, celebrate their successes, and help without expecting recognition. We are also discussing how responsibility and teamwork benefit everyone.",
+            es: "Esta semana, los estudiantes exploran la generosidad aprendiendo a considerar las necesidades de los demás, a celebrar sus éxitos y a ayudar sin esperar reconocimiento. También conversamos sobre cómo la responsabilidad y el trabajo en equipo benefician a todos.",
+          },
+          {
+            en: "**Continue the Conversation at Home:** Ask your child, \u201cWhat is one way you showed generosity this week?\u201d Then challenge them to find one way to help someone at home without being asked.",
+            es: "**Continúe la conversación en casa:** Pregúntele a su hijo/a: «¿Cuál es una manera en la que mostraste generosidad esta semana?» Luego rételo a encontrar una manera de ayudar a alguien en casa sin que se lo pidan.",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
@@ -191,10 +274,18 @@ export const newsletters: Newsletter[] = [
         color: "lilac",
         emoji: "📚",
         name: { en: "ELA", es: "Lengua y Literatura" },
-        body: [],
+        body: [
+          {
+            en: "This week, students are finishing their informative writing pieces about animal defense mechanisms. They will focus on revising, editing, and using evidence to support their writing before completing their end-of-unit assessment.",
+            es: "Esta semana, los estudiantes terminan sus textos informativos sobre los mecanismos de defensa de los animales. Se enfocarán en revisar, editar y usar evidencia para apoyar su escritura antes de completar su evaluación de fin de unidad.",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Weekly Reading Log due Friday, 12/18.",
+          es: "El registro de lectura semanal se entrega el viernes 18 de diciembre.",
+        },
         // The reading log is the same every week, so the link stays put.
         directionsLink: "/weekly-reading-log-directions.pdf",
         directionsLabel: {
@@ -207,10 +298,18 @@ export const newsletters: Newsletter[] = [
         color: "clay",
         emoji: "➗️",
         name: { en: "Math", es: "Matemáticas" },
-        body: [],
+        body: [
+          {
+            en: "This week, students are practicing estimating sums and differences. They will also strengthen their addition and subtraction skills by solving multi-digit problems using different strategies and the standard algorithm.",
+            es: "Esta semana, los estudiantes practican la estimación de sumas y diferencias. También fortalecerán sus habilidades de suma y resta resolviendo problemas de varios dígitos con distintas estrategias y con el algoritmo estándar.",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Worksheet due Friday, 12/18.",
+          es: "La hoja de trabajo se entrega el viernes 18 de diciembre.",
+        },
         directionsLink: "",
         directionsLabel: directions,
       },
@@ -222,7 +321,12 @@ export const newsletters: Newsletter[] = [
           en: "Social Studies",
           es: "Estudios Sociales",
         },
-        body: [],
+        body: [
+          {
+            en: "This week, students are exploring immigration to North Carolina and learning about the experiences of people who moved to the state. They will wrap up the unit with an assessment and a performance task.",
+            es: "Esta semana, los estudiantes exploran la inmigración a Carolina del Norte y aprenden sobre las experiencias de las personas que se mudaron al estado. Terminarán la unidad con una evaluación y una tarea de desempeño.",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
