@@ -187,6 +187,14 @@ export const newsletters: Newsletter[] = [
         en: "**Friday, 1/15** — Math Do Now Quiz",
         es: "**Viernes 15/1** — Examen corto (Do Now Quiz) de Matemáticas",
       },
+      {
+        en: "**Monday, 1/18** — Martin Luther King Jr. Day, no school",
+        es: "**Lunes 18/1** — Día de Martin Luther King Jr., no hay clases",
+      },
+      {
+        en: "**Friday, 1/22** — Teacher Workday, no school for students",
+        es: "**Viernes 22/1** — Día de trabajo para maestros, no hay clases para los estudiantes",
+      },
     ],
 
     reminders: [],
