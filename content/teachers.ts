@@ -46,8 +46,8 @@ export const teachers: Teacher[] = [
     email: "madisona.gelfand@cms.k12.nc.us",
     phone: "(330) 348-7950",
     aboutMe: {
-      en: "My name is Madison Gelfand and I'm from Cleveland, OH. This is my fifth year teaching at GVSA. I previously taught 2nd and 3rd grade, and I'm super excited to start my journey as a 4th grade reading teacher. I'm a proud pet parent to two cats, Orion and Aquila, and one dog, Echo. Some of my favorite things include reading, kayaking, and going on walks with Echo.",
-      es: "Me llamo Madison Gelfand y soy de Cleveland, Ohio. Este es mi quinto año enseñando en GVSA. Anteriormente enseñé segundo y tercer grado, y estoy muy emocionada de comenzar mi camino como maestra de lectura de cuarto grado. Soy orgullosa dueña de dos gatos, Orion y Aquila, y un perro, Echo. Algunas de mis cosas favoritas son leer, hacer kayak y salir a caminar con Echo.",
+      en: "My name is Madison Gelfand and I'm from Cleveland, OH. This is my fifth year teaching at GVSA, and I'm a National Board Certified Teacher. I previously taught 2nd and 3rd grade, and I'm super excited to start my journey as a 4th grade reading teacher. I'm a proud pet parent to two cats, Orion and Aquila, and one dog, Echo. Some of my favorite things include reading, kayaking, and going on walks with Echo.",
+      es: "Me llamo Madison Gelfand y soy de Cleveland, Ohio. Este es mi quinto año enseñando en GVSA y soy Maestra Certificada por la Junta Nacional (National Board Certified Teacher). Anteriormente enseñé segundo y tercer grado, y estoy muy emocionada de comenzar mi camino como maestra de lectura de cuarto grado. Soy orgullosa dueña de dos gatos, Orion y Aquila, y un perro, Echo. Algunas de mis cosas favoritas son leer, hacer kayak y salir a caminar con Echo.",
     },
     education: [
       {
