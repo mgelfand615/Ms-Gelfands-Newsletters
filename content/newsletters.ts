@@ -139,9 +139,31 @@ export const newsletters: Newsletter[] = [
       es: "¡Espero que todos tengan unas vacaciones de invierno relajantes y llenas de familia y amigos! Regresamos a la escuela el **lunes 4 de enero de 2027.** Por favor siga leyendo para ver lo que viene la semana en que regresemos.",
     },
 
-    updates: [],
+    updates: [
+      {
+        text: {
+          en: "**Our first week back will be a quiet one.** We will be reestablishing our expectations and routines and starting new units. Please take some time to talk with your child about our school-wide expectations and about the importance of locking in so that we are properly prepared for the EOGs.",
+          es: "**Nuestra primera semana de regreso será tranquila.** Volveremos a establecer nuestras expectativas y rutinas y comenzaremos unidades nuevas. Por favor, tómese un momento para hablar con su hijo/a sobre las expectativas de toda la escuela y sobre la importancia de concentrarse de lleno para estar bien preparados para los EOG.",
+        },
+      },
+      {
+        text: {
+          en: "**New homework is coming home after break.** I will be working with students on the skills that are essential for the EOGs and sending home additional practice — one short worksheet per week. Please be on the lookout for it.",
+          es: "**Después de las vacaciones llegará tarea nueva a casa.** Trabajaré con los estudiantes en las destrezas esenciales para los EOG y enviaré práctica adicional a casa: una hoja de trabajo corta por semana. Por favor, esté atento/a a esa tarea.",
+        },
+      },
+      {
+        text: {
+          en: "**Students will take short checkpoint quizzes every one to two weeks.** My goal is to share with you how your child is doing on them.",
+          es: "**Los estudiantes harán pruebas cortas de control cada una o dos semanas.** Mi meta es compartir con usted cómo le va a su hijo/a en ellas.",
+        },
+      },
+    ],
 
-    updatesClose: blank,
+    updatesClose: {
+      en: "In the meantime, please let me know if you have any questions about where your child stands or what you can do to support at home.",
+      es: "Mientras tanto, por favor avíseme si tiene alguna pregunta sobre cómo va su hijo/a o sobre qué puede hacer para apoyarlo/a en casa.",
+    },
 
     upcomingDates: [
       {
