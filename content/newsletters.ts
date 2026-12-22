@@ -166,7 +166,28 @@ export const newsletters: Newsletter[] = [
       },
     ],
 
-    futureDates: [],
+    futureDates: [
+      {
+        en: "**Monday, 1/11 - Friday, 1/15** — DIBELS testing during ALL Block",
+        es: "**Lunes 11/1 a viernes 15/1** — Pruebas DIBELS durante el bloque ALL",
+      },
+      {
+        en: "**Monday, 1/11** — Math Unit 4 Test",
+        es: "**Lunes 11/1** — Examen de la Unidad 4 de Matemáticas",
+      },
+      {
+        en: "**Monday, 1/11** — Science Performance Task",
+        es: "**Lunes 11/1** — Tarea de desempeño de Ciencias",
+      },
+      {
+        en: "**Wednesday, 1/13** — ELA Module 2 Unit 3 Mid-Unit Assessment",
+        es: "**Miércoles 13/1** — Evaluación de Mitad de Unidad del Módulo 2, Unidad 3 (Lengua y Literatura)",
+      },
+      {
+        en: "**Friday, 1/15** — Math Do Now Quiz",
+        es: "**Viernes 15/1** — Examen corto (Do Now Quiz) de Matemáticas",
+      },
+    ],
 
     reminders: [],
 
