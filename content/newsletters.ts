@@ -132,7 +132,12 @@ export const newsletters: Newsletter[] = [
       es: "4 - 8 de enero",
     },
 
-    updatesLead: blank,
+    // A break-week note, so it reads as a short message rather than a list
+    // of one bullet.
+    updatesLead: {
+      en: "I hope everyone has a relaxing winter break filled with family and friends! We will return to school on **Monday, January 4, 2027.** Please read on to see what is coming up the week we are back.",
+      es: "¡Espero que todos tengan unas vacaciones de invierno relajantes y llenas de familia y amigos! Regresamos a la escuela el **lunes 4 de enero de 2027.** Por favor siga leyendo para ver lo que viene la semana en que regresemos.",
+    },
 
     updates: [],
 
@@ -176,7 +181,16 @@ export const newsletters: Newsletter[] = [
           en: "Social Emotional Learning",
           es: "Aprendizaje Socioemocional",
         },
-        body: [],
+        body: [
+          {
+            en: "This week, students are starting a new unit on responsibility. They will talk about following through on what they say they will do, taking care of their own belongings and our classroom, and owning their choices.",
+            es: "Esta semana, los estudiantes comienzan una nueva unidad sobre la responsabilidad. Hablarán sobre cumplir con lo que dicen que van a hacer, cuidar sus pertenencias y nuestro salón, y hacerse cargo de sus decisiones.",
+          },
+          {
+            en: "**Continue the Conversation at Home:** Ask your child, \u201cWhat is one responsibility you have at school, and one you have at home?\u201d",
+            es: "**Continúe la conversación en casa:** Pregúntele a su hijo/a: «¿Cuál es una responsabilidad que tienes en la escuela y una que tienes en casa?»",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
@@ -188,10 +202,18 @@ export const newsletters: Newsletter[] = [
         color: "lilac",
         emoji: "📚",
         name: { en: "ELA", es: "Lengua y Literatura" },
-        body: [],
+        body: [
+          {
+            en: "This week, students are beginning their choose-your-own-adventure animal defense narratives. They will share their informational writing with their peers, build a character profile supported by their research, and plan a plot using what they have learned about their animal and its defense mechanisms.",
+            es: "Esta semana, los estudiantes comienzan sus narraciones de «elige tu propia aventura» sobre la defensa de los animales. Compartirán sus textos informativos con sus compañeros, crearán un perfil de personaje basado en su investigación y planificarán una trama usando lo que han aprendido sobre su animal y sus mecanismos de defensa.",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Weekly Reading Log due Friday, 1/8.",
+          es: "El registro de lectura semanal se entrega el viernes 8 de enero.",
+        },
         // The reading log is the same every week, so the link stays put.
         directionsLink: "/weekly-reading-log-directions.pdf",
         directionsLabel: {
@@ -204,22 +226,35 @@ export const newsletters: Newsletter[] = [
         color: "clay",
         emoji: "➗️",
         name: { en: "Math", es: "Matemáticas" },
-        body: [],
+        body: [
+          {
+            en: "This week, students are adding and subtracting multi-digit numbers using the standard algorithm, including subtracting when there are several zeros to regroup. We will finish the week solving problems with large numbers and reviewing Unit 4.",
+            es: "Esta semana, los estudiantes suman y restan números de varios dígitos con el algoritmo estándar, incluso cuando hay que reagrupar con varios ceros. Terminaremos la semana resolviendo problemas con números grandes y repasando la Unidad 4.",
+          },
+        ],
         span: "half",
         showHomework: true,
-        homework: blank,
+        homework: {
+          en: "Worksheet due Friday, 1/8.",
+          es: "La hoja de trabajo se entrega el viernes 8 de enero.",
+        },
         directionsLink: "",
         directionsLabel: directions,
       },
       {
         id: "social-studies",
         color: "ice",
-        emoji: "🌎",
+        emoji: "🔬",
         name: {
-          en: "Social Studies",
-          es: "Estudios Sociales",
+          en: "Science",
+          es: "Ciencias",
         },
-        body: [],
+        body: [
+          {
+            en: "This week, students are starting a new Earth's Systems unit. They will build a Driving Question Board to capture their own questions, investigate as scientists, and read to explain what they are discovering.",
+            es: "Esta semana, los estudiantes comienzan una nueva unidad sobre los Sistemas de la Tierra. Crearán un tablero de preguntas guía para anotar sus propias preguntas, investigarán como científicos y leerán para explicar lo que van descubriendo.",
+          },
+        ],
         span: "full",
         showHomework: false,
         homework: blank,
